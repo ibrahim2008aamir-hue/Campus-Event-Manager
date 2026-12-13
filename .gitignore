@@ -1,0 +1,14 @@
+
+# Local database and original dataset
+data/Event_Manager_Flat_File.csv
+database/*.db
+database/*.db-journal
+database/*.db-wal
+database/*.db-shm
+
+# Local database and original dataset
+data/Event_Manager_Flat_File.csv
+database/*.db
+database/*.db-journal
+database/*.db-wal
+database/*.db-shm
