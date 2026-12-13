@@ -23,6 +23,34 @@ society_id,society_name,society_head,event_id,event_name,event_date,venue,venue_
 111,Robotics Club,Daniyal Khan,111,Robotics Challenge,2026-11-04,Engineering Lab,60,307,Ahmed Nawaz,4,Attended
 112,Environmental Club,Zainab Malik,112,Green Campus Campaign,2026-11-06,Main Ground,500,308,Ayesha Iqbal,2,Confirmed
 112,Environmental Club,Zainab Malik,112,Green Campus Campaign,2026-11-06,Main Ground,500,309,Bilal Hassan,5,Confirmed
+mkdir -p data
+
+cat > data/demo_event_manager.csv <<'EOF'
+society_id,society_name,society_head,event_id,event_name,event_date,venue,venue_capacity,student_id,student_name,semester,registration_status
+101,Entrepreneurship Club,Areeb Malik,101,Startup Pitch Competition,2026-10-14,Seminar Hall,80,301,Zoya Hassan,3,Confirmed
+101,Entrepreneurship Club,Areeb Malik,101,Startup Pitch Competition,2026-10-14,Seminar Hall,80,302,Hamza Tariq,4,Attended
+102,Literary and Debates Society,Fatima Noor,102,Inter University Debate,2026-10-16,Auditorium,300,303,Rayyan Ahmed,2,Confirmed
+102,Literary and Debates Society,Fatima Noor,102,Inter University Debate,2026-10-16,Auditorium,300,304,Maham Ali,5,Attended
+103,Sports Club,Saad Farooq,103,Cricket Championship,2026-10-18,Main Ground,500,305,Daniyal Shah,3,Confirmed
+103,Sports Club,Saad Farooq,103,Cricket Championship,2026-10-18,Main Ground,500,306,Hania Khalid,1,Waitlisted
+104,Arts and Dramatics Club,Eman Raza,104,Drama Festival,2026-10-20,Auditorium,300,307,Ahmed Nawaz,4,Confirmed
+104,Arts and Dramatics Club,Eman Raza,104,Drama Festival,2026-10-20,Auditorium,300,308,Ayesha Iqbal,2,Attended
+105,Media Club,Usman Javed,105,Photography Workshop,2026-10-22,Media Lab,50,309,Bilal Hassan,5,Confirmed
+105,Media Club,Usman Javed,105,Photography Workshop,2026-10-22,Media Lab,50,310,Amna Tariq,3,Attended
+106,Music Club,Hassan Raza,106,Campus Music Night,2026-10-24,Auditorium,300,311,Ali Farooq,2,Confirmed
+106,Music Club,Hassan Raza,106,Campus Music Night,2026-10-24,Auditorium,300,312,Sara Malik,4,Waitlisted
+107,Photography Club,Maryam Javed,107,Photo Exhibition,2026-10-26,Exhibition Hall,100,313,Omar Siddiqui,6,Confirmed
+107,Photography Club,Maryam Javed,107,Photo Exhibition,2026-10-26,Exhibition Hall,100,314,Hira Aslam,1,Attended
+108,Character Building Club,Ahmed Raza,108,Leadership Seminar,2026-10-28,Seminar Hall,80,315,Fahad Mehmood,5,Confirmed
+108,Character Building Club,Ahmed Raza,108,Leadership Seminar,2026-10-28,Seminar Hall,80,301,Zoya Hassan,3,Attended
+109,Patriotic Club,Iqra Saleem,109,National Heritage Day,2026-10-30,Main Ground,500,302,Hamza Tariq,4,Confirmed
+109,Patriotic Club,Iqra Saleem,109,National Heritage Day,2026-10-30,Main Ground,500,303,Rayyan Ahmed,2,Confirmed
+110,Culinary and Hospitality Club,Talha Mirza,110,Food Festival,2026-11-02,Food Court,150,304,Maham Ali,5,Attended
+110,Culinary and Hospitality Club,Talha Mirza,110,Food Festival,2026-11-02,Food Court,150,305,Daniyal Shah,3,Confirmed
+111,Robotics Club,Daniyal Khan,111,Robotics Challenge,2026-11-04,Engineering Lab,60,306,Hania Khalid,1,Confirmed
+111,Robotics Club,Daniyal Khan,111,Robotics Challenge,2026-11-04,Engineering Lab,60,307,Ahmed Nawaz,4,Attended
+112,Environmental Club,Zainab Malik,112,Green Campus Campaign,2026-11-06,Main Ground,500,308,Ayesha Iqbal,2,Confirmed
+112,Environmental Club,Zainab Malik,112,Green Campus Campaign,2026-11-06,Main Ground,500,309,Bilal Hassan,5,Confirmed
 113,Technology Innovation Club,Shumail Ahmed,113,AI Innovation Workshop,2026-11-08,Computer Lab,40,310,Amna Tariq,3,Attended
 113,Technology Innovation Club,Shumail Ahmed,113,AI Innovation Workshop,2026-11-08,Computer Lab,40,311,Ali Farooq,2,Confirmed
 114,Bahria Visionary Club,Mahnoor Ali,114,Career Development Seminar,2026-11-10,Seminar Hall,80,312,Sara Malik,4,Confirmed
